@@ -3,9 +3,9 @@ package model
 import "time"
 
 type UsageLimit struct {
-	Status       string `json:"status"`
-	ResetInSec   int    `json:"resetInSec"`
-	UsagePercent int    `json:"usagePercent"`
+	Status       string  `json:"status"`
+	ResetInSec   int     `json:"resetInSec"`
+	UsagePercent float64 `json:"usagePercent"`
 }
 
 type QuotaData struct {
