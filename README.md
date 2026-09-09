@@ -1,3 +1,5 @@
+
+
 # OpenCode Go Pool
 
 管理多个 [opencode.ai](https://opencode.ai) 账号的池化工具。定时抓取每个账号的配额和用量，并将有效账号的 API Key 自动同步到 [CLIProxyAPI (CPA)](https://github.com/router-for-me/CLIProxyAPI) 实现多账号负载均衡。
@@ -40,7 +42,7 @@ cd web
 npm ci
 npm run build
 cd ..
-cp -r web/dist internal/frontend/dist   # Windows: xcopy web\dist internal\frontend\dist\ /e /i /y
+cp -r web/dist/. internal/frontend/dist   # Windows: xcopy web\dist internal\frontend\dist\ /e /i /y
 
 # 2a) 直接运行（开发用，读取当前目录 config.yaml）
 go run ./cmd/server
